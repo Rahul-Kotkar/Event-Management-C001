@@ -1,0 +1,906 @@
+h1,
+h2,
+h3,
+h4 {
+  font-family: cursive;
+  color: #3c1c1c;
+}
+
+p,
+a,
+li,
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/*========================================================== Navbar =======================================================*/
+
+.logo {
+  height: 70px;
+  width: 70px;
+  border-radius: 50%;
+  display: flex;
+  margin-left: 10px;
+}
+
+.nav-link {
+  position: relative;
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  display: flex;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background-color: #df8d57;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar {
+  width: 100%;
+}
+
+/* Login Button */
+.login-btn {
+  background-color: #8B4513;
+  color: beige !important;
+  font-weight: 600;
+  border-radius: 30px;
+  padding: 8px 20px;
+  transition: 0.3s;
+  margin-left: 15px;
+  border: none;
+}
+
+.login-btn:hover {
+  background-color: beige;
+  color: #8B4513 !important;
+}
+
+/* Navbar Glass Effect */
+.custom-navbar {
+  background: rgba(14, 13, 13, 0.4);
+  /* semi-transparent */
+  backdrop-filter: blur(10px);
+  /* blur effect */
+  position: absolute;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+
+/*==========================================================footer=======================================================*/
+
+footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 5px 0 5px 0;
+}
+
+footer .footer-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer .footer-logo img {
+  max-width: 120px;
+  margin-bottom: 20px;
+}
+
+footer .footer-menu a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+footer .footer-menu a:hover {
+  color: #8B4513;
+}
+
+footer .social-icons a {
+  color: #fff;
+  font-size: 20px;
+  margin: 0 10px;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+footer .social-icons a:hover {
+  color: #8B4513;
+}
+
+footer hr {
+  border: 1px solid #fff;
+  width: 80%;
+  margin: 20px auto;
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  color: #8B4513;
+  border-radius: 40%;
+  padding: 8px;
+  font-size: 30px;
+  text-align: center;
+  z-index: 1000;
+}
+
+.whatsapp-float:hover {
+  color: #8B4513;
+}
+
+
+/*========================================================== Home =======================================================*/
+
+.hero_home {
+  background: url('event_hero1.jpg') center/cover no-repeat;
+  height: 650px;
+  position: relative;
+}
+
+.hero_home::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.hero_home h1,
+.hero_home h3,
+.hero_home p {
+  position: relative;
+  color: white;
+}
+
+/*========================================================== career section =======================================================*/
+
+.career-preview {
+  background: #eee url('career_preview.jpg') center/cover no-repeat;
+  color: black;
+}
+
+.career-preview h2 {
+  font-size: 2.5rem;
+  color: #3c1c1c;
+}
+
+.career-preview p {
+  font-size: 16px;
+  max-width: 850px;
+  line-height: 1.7;
+}
+
+.career-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  transition: transform 0.3s ease, background 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.career-card:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.career-card h4 {
+  color: #df8d57;
+}
+
+.career-btn {
+  background: #8B4513;
+  color: beige;
+  font-weight: 600;
+  border-radius: 30px;
+  padding: 12px 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.career-btn:hover {
+  background: beige;
+  color: #8B4513;
+  border: 1px solid #3c1c1c;
+}
+
+
+/*======================================================= Slider =======================================================*/
+.carousel-caption {
+  bottom: 35%;
+}
+
+.carousel-caption h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+}
+
+.carousel-caption p {
+  font-size: 1.2rem;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+}
+
+section {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 50px;
+  text-align: center;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #f8d210;
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+/*---------------------------------------------------------about--------------------------------------------------------------------*/
+
+.hero_about {
+  background: url('../Public/Assets/Images/hero_about.jpg') center/cover no-repeat;
+  height: 500px;
+  position: relative;
+}
+
+.hero_about::before {
+
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+
+}
+
+.hero_about h1,
+.hero_about h3,
+.hero_about p {
+  position: relative;
+  color: white;
+
+}
+
+.hero h1 {
+  color: #f5f3f3;
+  /* background: rgba(59, 42, 26, 0.6); */
+  padding: 10px 40px;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Mission Vision Section */
+.mission-vision {
+  padding: 60px 0;
+}
+
+.card-custom {
+  background-color: #ede3d5;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* center horizontally */
+  justify-content: center;
+  /* center vertically */
+  text-align: center;
+}
+
+.card-custom:hover {
+  transform: translateY(-8px);
+}
+
+.card-custom h3 {
+  color: #3b2a1a;
+  margin-top: 15px;
+}
+
+.card-custom p {
+  color: #4a3b2e;
+}
+
+.icon-circle {
+  width: 70px;
+  height: 70px;
+  background-color: #fafafa;
+  color: #3a382f;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 50px;
+  transition: 0.3s;
+}
+
+.icon-circle:hover {
+  background-color: #5c4033;
+  color: #f5f8f5;
+}
+
+.btn-custom {
+  background-color: #3b2a1a;
+  color: #fff;
+  border-radius: 25px;
+  padding: 10px 30px;
+}
+
+.btn-custom:hover {
+  background-color: #5c4033;
+  color: #fff;
+}
+
+
+.stats-card {
+  background-color: #ede3d5;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+  color: #ede3d5;
+
+}
+
+.stats-icon {
+  font-size: 40px;
+  color: #5A3E1B;
+
+  margin-bottom: 15px;
+}
+
+.stats-title {
+  font-weight: 700;
+  font-size: 20px;
+  color: #5A3E1B;
+
+}
+
+.stats-text {
+  font-size: 15px;
+  color: #3e2e1f;
+}
+
+.accordion-button {
+  background-color: #ede3d5 !important;
+  color: #000 !important;
+  font-weight: 600;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  position: relative;
+}
+
+.accordion-button::after {
+  content: '+';
+  font-size: 22px;
+  font-weight: bold;
+  color: #6d462b;
+  margin-left: auto;
+  background-image: none !important;
+}
+
+.accordion-button:not(.collapsed)::after {
+  content: '-';
+}
+
+.accordion-body {
+  background: #f8f5f0;
+  color: #333;
+  border-radius: 0 0 8px 8px;
+}
+
+/*----------------------------------------------------------------------service---------------------------------------------------------------*/
+
+.section-title {
+  text-align: center;
+  font-family: cursive;
+  font-weight: bold;
+  color: #3c1c1c;
+  padding-top: 40px;
+  padding-bottom: 20px;
+}
+
+.hero_service {
+  background: url('../Public/Assets/Images/hero_service2.jpg') center/cover no-repeat;
+  height: 500px;
+  position: relative;
+  /* padding: 0; */
+}
+
+.hero_service::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+
+}
+
+.hero_service h1,
+.hero_service h3,
+.hero_service p {
+  position: relative;
+  color: white;
+
+}
+
+
+.award-section {
+  padding: 40px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.award-section img {
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.award-title {
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  color: #444;
+}
+
+.award-text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/*======================================================= Services Section ===============================================*/
+#services {
+  background-color: #eee;
+}
+
+.service-card {
+  background: white;
+  border-radius: 15px;
+  padding: 40px 25px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.service-card i {
+  font-size: 45px;
+  color: #ebc052;
+  margin-bottom: 20px;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/*======================================================= Gallery =======================================================*/
+#gallery .gallery-img {
+  border-radius: 15px;
+  transition: 0.3s;
+  height: 250px;
+
+}
+
+#gallery .gallery-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+
+/*==========================================================Events bday=======================================================*/
+.hero_events1 {
+  background: url('../Public/Assets/Images/event_hero1.jpg') center/cover no-repeat;
+  height: 500px;
+  position: relative;
+}
+
+.hero_events1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.hero_events1 h1,
+.hero_events1 h3,
+.hero_events1 p {
+  position: relative;
+  color: white;
+}
+
+/*==========================================================Events babyshower=======================================================*/
+
+.hero_events2 {
+  background: url('../Public/Assets/Images/events_hero2.jpg') center/cover no-repeat;
+  height: 500px;
+  position: relative;
+}
+
+.hero_events2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.hero_events2 h1,
+.hero_events2 h3,
+.hero_events2 p {
+  position: relative;
+  color: white;
+}
+
+/*==========================================================Events anniversary=======================================================*/
+
+
+.hero_events3 {
+  background: url('../Public/Assets/Images/events_hero3.jpg') center/cover no-repeat;
+  height: 500px;
+  position: relative;
+}
+
+.hero_events3::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.hero_events3 h1,
+.hero_events3 h3,
+.hero_events3 p {
+  position: relative;
+  color: white;
+}
+
+/*========================================================== Events wedding=======================================================*/
+
+
+.hero_events4 {
+  background: url('../Public/Assets/Images/events_hero4.jpg') center/cover no-repeat;
+  height: 500px;
+  position: relative;
+}
+
+.hero_events4::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.hero_events4 h1,
+.hero_events4 h3,
+.hero_events4 p {
+  position: relative;
+  color: white;
+}
+
+/*==========================================================career hero section=======================================================*/
+
+.hero_career {
+  background: url('hero_career.jpg') center/cover no-repeat;
+  height: 500px;
+  position: relative;
+}
+
+.hero_career::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.hero_career h1,
+.hero_career h3,
+.hero_career p {
+  position: relative;
+  color: white;
+}
+
+/*========================================================== Feedback =======================================================*/
+.btn-contact {
+  background-color: #8b0000;
+  color: white;
+  border-radius: 20px;
+  padding: 6px 18px;
+}
+
+.feedback-form-section {
+  max-width: 700px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.form-title {
+  font-family: cursive;
+  font-weight: bold;
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #3c1c1c;
+}
+
+.btn-submit {
+  background-color: #e3c4a8;
+  border: none;
+  padding: 10px 25px;
+  font-weight: 500;
+  border-radius: 20px;
+}
+
+.btn-submit:hover {
+  background-color: #d8b89a;
+}
+
+.section-title {
+  text-align: center;
+  font-family: cursive;
+  font-weight: bold;
+  font-size: 32px;
+  color: #3c1c1c;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.feedback-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+  height: 100%;
+}
+
+.client-name {
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+.client-msg {
+  font-size: 15px;
+  color: #555;
+}
+
+.stars {
+  color: #ffc107;
+}
+
+/*==========================================Feedback=======================================================*/
+.hero_events5 {
+  background: url('../Public/Assets/Images/hero_feedback.jpg') center/cover no-repeat;
+  height: 500px;
+  position: relative;
+}
+
+.hero_events5::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.hero_events5 h1,
+.hero_events5 h3,
+.hero_events5 p {
+  position: relative;
+  color: white;
+}
+
+
+.btn-contact {
+  background-color: #8b0000;
+  color: white;
+  border-radius: 20px;
+  padding: 6px 18px;
+}
+
+.feedback-form-section {
+  max-width: 700px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.form-title {
+  font-family: cursive;
+  font-weight: bold;
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #3c1c1c;
+}
+
+.btn-submit {
+  background-color: #e3c4a8;
+  border: none;
+  padding: 10px 25px;
+  font-weight: 500;
+  border-radius: 20px;
+}
+
+.btn-submit:hover {
+  background-color: #d8b89a;
+}
+
+.section-title {
+  text-align: center;
+  font-family: cursive;
+  font-weight: bold;
+  font-size: 32px;
+  color: #3c1c1c;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.feedback-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+  height: 100%;
+  text-align: center;
+}
+
+.feedback-card .card-img {
+  align-items: center;
+
+  /* horizontally center */
+
+}
+
+.client-name {
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+.client-msg {
+  font-size: 17px;
+  color: #555;
+}
+
+.stars {
+  color: #ffc107;
+}
+
+/*-------------------------------------------------- /blog/ ----------------------------------------- */
+
+
+.hero_blog {
+  background: url('../Public/Assets/Images/hero_blog.jpg') center/cover no-repeat;
+  height: 500px;
+  position: relative;
+
+}
+
+.hero_blog::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+
+}
+
+.hero_blog h1,
+.hero_blog h3,
+.hero_blog p {
+  position: relative;
+  color: white;
+
+}
+
+
+
+.event-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.event-box video,
+.event-box img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.event-title {
+  font-weight: bold;
+  font-size: 26px;
+  text-transform: uppercase;
+  color: #333;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.event-text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/*--------------------------------------contact-----------------------------------------------------*/
+.hero_events6 {
+  background: url('../Public/Assets/Images/hero_contact.jpg') center/cover no-repeat;
+  height: 500px;
+  position: relative;
+}
+
+.hero_events6::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.hero_events6 h1,
+.hero_events6 h3,
+.hero_events6 p {
+  position: relative;
+  color: white;
+}
+
+
+
+
+.contact-section {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  height: 100%;
+}
+
+.contact-heading {
+  font-family: 'Playfair Display', serif;
+  color: #4b2e2e;
+  /* Dark Brown */
+  margin-bottom: 20px;
+}
+
+.form-control {
+  border: 1px solid #4b2e2e;
+  border-radius: 10px;
+}
+
+.btn-submit {
+  background: #4b2e2e;
+  color: #fff;
+  border-radius: 30px;
+  padding: 10px 30px;
+  transition: 0.3s;
+}

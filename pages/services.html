@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="../CSS/style.css" />
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+
+  <body style="background-color: #eee">
+    <!--=================================================== Navbar ===================================================-->
+    <header class="sticky-top">
+      <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+        <div class="container-fluid">
+          <img
+            src="../Public/Assets/Images/logo.jpg"
+            alt="logo"
+            class="logo me-5"
+          />
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto mt-3">
+              <li class="nav-item ms-4">
+                <a class="nav-link text-white" href="../index.html">HOME</a>
+              </li>
+              <li class="nav-item ms-4">
+                <a class="nav-link text-white" href="about.html">ABOUT US</a>
+              </li>
+              <li class="nav-item ms-4">
+                <a class="nav-link text-white" href="services.html">SERVICES</a>
+              </li>
+
+              <!-- Dropdown fixed -->
+              <li class="nav-item dropdown ms-4">
+                <a
+                  class="nav-link dropdown-toggle text-white"
+                  href="#"
+                  id="eventDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  EVENTS
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="eventDropdown">
+                  <li>
+                    <a class="dropdown-item" href="birthday.html">Birthday</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="babyshower.html"
+                      >Baby Shower</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="anniversary.html"
+                      >Anniversary</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="wedding.html">Wedding</a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="nav-item ms-4">
+                <a class="nav-link text-white" href="blog.html">BLOG</a>
+              </li>
+
+              <li class="nav-item ms-4">
+                <a class="nav-link text-white" href="feedback.html">FEEDBACK</a>
+              </li>
+              <li class="nav-item ms-4">
+                <a class="nav-link text-white" href="contact.html">CONTACT</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!--=================================================== Hero Section =============================================================-->
+    <section class="hero_service text-center">
+      <div data-aos="zoom-in">
+        <h1 class="fw-bold" style="padding-top: 150px; margin-bottom: 20px">
+          "Seamless services, stunning events"
+        </h1>
+        <h3>SAI Events > Services</h3>
+      </div>
+    </section>
+
+    <!--=================================================== Services Section ===================================================-->
+    <section class="pt-0">
+      <h2 class="section-title text-center" data-aos="fade-up">Our Services</h2>
+      <div class="container award-section">
+        <!-- Row 1 -->
+        <div class="row align-items-center" data-aos="fade-right">
+          <div class="col-md-4">
+            <img
+              src="../Public/Assets/Images/b6.jpg"
+              alt="Award Image"
+              style="height: 200px; width: 90%"
+            />
+          </div>
+          <div class="col-md-8">
+            <div class="award-title">BIRTHDAY PARTY DECORATION</div>
+            <div class="award-text">
+              Birthdays are meant to be celebrated with joy, color, and
+              unforgettable memories! ...
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Row 2 -->
+    <section>
+      <div class="container award-section">
+        <div
+          class="row align-items-center flex-md-row-reverse"
+          data-aos="fade-left"
+        >
+          <div class="col-md-4">
+            <img
+              src="../Public/Assets/Images/w6.webp"
+              style="height: 200px; width: 80%"
+            />
+          </div>
+          <div class="col-md-8">
+            <div class="award-title">WEDDING & RECEPTION DECORATION</div>
+            <div class="award-text">
+              Your wedding day is one of the most memorable moments of your
+              life...
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Row 3 -->
+    <section>
+      <div class="container award-section">
+        <div class="row align-items-center" data-aos="fade-right">
+          <div class="col-md-4">
+            <img
+              src="../Public/Assets/Images/by4.jpg"
+              alt="Award Image"
+              style="height: 200px; width: 90%"
+            />
+          </div>
+          <div class="col-md-8">
+            <div class="award-title">BABY SHOWER DECORATION</div>
+            <div class="award-text">
+              Welcome the joy of a new beginning with our Baby Shower Decoration
+              Service...
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Row 4 -->
+    <section>
+      <div class="container award-section">
+        <div
+          class="row align-items-center flex-md-row-reverse"
+          data-aos="fade-left"
+        >
+          <div class="col-md-4">
+            <img
+              src="../Public/Assets/Images/ann2.jpg"
+              style="height: 200px; width: 80%"
+            />
+          </div>
+          <div class="col-md-8">
+            <div class="award-title">ANNIVERSARY DECORATION</div>
+            <div class="award-text">
+              Celebrate your special day with elegance and style...
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Row 5 -->
+    <section>
+      <div class="container award-section">
+        <div class="row align-items-center" data-aos="fade-right">
+          <div class="col-md-4">
+            <img
+              src="../Public/Assets/Images/naming.jpg"
+              alt="Award Image"
+              style="height: 200px; width: 90%"
+            />
+          </div>
+          <div class="col-md-8">
+            <div class="award-title">Naming Ceremony</div>
+            <div class="award-text">
+              The Namkaran ceremony is a cherished ritual in rural India...
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--=================================================== Footer ===================================================-->
+    <footer>
+      <div class="footer-logo">
+        <img src="../Public/Assets/Images/logo.jpg" alt="Logo" class="logo" />
+      </div>
+      <div class="footer-menu">
+        <a href="../index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./services.html">Service</a>
+      </div>
+      <div class="social-icons my-3">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/osk_events_/"
+          ><i class="fab fa-instagram"></i
+        ></a>
+      </div>
+      <hr />
+      <p>© Copyright <strong>SAI EVENTS</strong>. All Rights Reserved</p>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/9172889941" class="whatsapp-float" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="loginModalLabel">Login</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form>
+              <div class="mb-3">
+                <label for="loginEmail" class="form-label">Email address</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="loginEmail"
+                  placeholder="Enter email"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="loginPassword" class="form-label">Password</label>
+                <input
+                  type="password"
+                  class="form-control"
+                  id="loginPassword"
+                  placeholder="Password"
+                />
+              </div>
+              <div class="d-grid">
+                <button
+                  type="submit"
+                  class="btn btn-outline-secondary"
+                  style="background-color: #6d462b; color: aliceblue"
+                >
+                  Login
+                </button>
+              </div>
+              <div class="text-link text-center">
+                <small> Don't have an account? <a href="#">Sign up</a></small>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 1200, once: true });
+    </script>
+  </body>
+</html>
